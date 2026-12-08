@@ -1,8 +1,8 @@
 {
-  "version": "0.0.38",
-  "displayVersion": "Beta 0.0.38",
-  "downloadUrl": "https://github.com/pabloramiirezz/LosAutistas-Pack/releases/download/launcher-v0.0.38/Instalador.Los.Autistas.exe",
-  "sha256": "d72580bf85a91efd6971fa5b0a71603dbf982dd6dbf9a7f20a5dbe595d9834ba",
-  "notes": "una pila de arreglos",
-  "publishedAt": "2026-11-15T11:48:49.5062039+00:00"
+  "version": "0.0.39",
+  "displayVersion": "Beta 0.0.39",
+  "downloadUrl": "https://github.com/pabloramiirezz/LosAutistas-Pack/releases/download/launcher-v0.0.39/Instalador.Los.Autistas.exe",
+  "sha256": "8ce765c69d3063f978073f2945cec710b822316c4ff32d50ef322cba6739700e",
+  "notes": "ultimos retoques de versiones",
+  "publishedAt": "2026-12-08T19:12:45.2118745+00:00"
 }
