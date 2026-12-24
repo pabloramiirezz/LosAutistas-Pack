@@ -2,8 +2,8 @@
   "packs": [
     {
       "packId": "navidad2.0",
-      "packName": "Los Autistas Navidad 2.0",
-      "recommendedVersion": "1.1",
+      "packName": "Los Autistas Navidad",
+      "recommendedVersion": "2.0.0",
       "versions": [
         {
           "version": "1.0",
@@ -32,6 +32,10 @@
         {
           "version": "1.1",
           "manifest": "packs/navidad2.0/1.1/manifest.json"
+        },
+        {
+          "version": "2.0.0",
+          "manifest": "packs/navidad2.0/2.0.0/manifest.json"
         }
       ]
     }
